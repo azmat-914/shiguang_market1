@@ -1,5 +1,8 @@
 # 拾光集市
 
+- 学号：202433452308
+- 姓名：艾孜买提·吐尔逊
+
 一个可用于课程答辩的 B2C 在线购物网站，包含顾客端、销售管理后台、JWT 鉴权、购物车、订单、模拟支付、库存事务、邮件记录和销售报表。
 
 ## 技术栈
@@ -12,8 +15,7 @@
 
 ```text
 backend/       Spring Boot REST API
-frontend/      Vue 3 顾客端与管理后台
-deploy/        Nginx 配置
+frontend/      Vue 3 顾客端与管理后台（含 Nginx 配置）
 docker-compose.yml
 ```
 
