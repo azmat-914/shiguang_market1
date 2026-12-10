@@ -1,4 +1,5 @@
 <script setup lang="ts">
+// 登录/注册页：表单校验、密码可见切换。AI 辅助生成，作者已阅读理解并对代码负责。
 import { reactive, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { ArrowRight, ShieldCheck, UserPlus, Eye, EyeOff } from 'lucide-vue-next'

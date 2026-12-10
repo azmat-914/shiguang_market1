@@ -1,4 +1,5 @@
 <script setup lang="ts">
+// 订单页：模拟收银台、确认支付与取消订单。AI 辅助生成，作者已阅读理解并对代码负责。
 import { onMounted, ref } from 'vue'
 import { PackageCheck, CreditCard, QrCode, Wallet } from 'lucide-vue-next'
 import { ElMessage, ElMessageBox } from 'element-plus'

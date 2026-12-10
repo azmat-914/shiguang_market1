@@ -1,3 +1,4 @@
+// 全局状态与接口封装。AI 辅助生成，作者已阅读理解并对代码负责。
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
 import type { Order, Product, User, Category, CartItem, Stats } from '../types'

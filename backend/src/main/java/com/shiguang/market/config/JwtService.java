@@ -10,6 +10,10 @@ import java.time.*;
 import java.time.temporal.ChronoUnit;
 import java.util.Date;
 
+/**
+ * JWT 签发与解析。
+ * <p>AI 辅助生成：作者已阅读理解其逻辑，并对本类代码负责。</p>
+ */
 @Service
 public class JwtService {
     private final SecretKey key;

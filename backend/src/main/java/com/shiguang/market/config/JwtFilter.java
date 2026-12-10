@@ -13,6 +13,10 @@ import org.springframework.web.filter.OncePerRequestFilter;
 import java.io.IOException;
 import java.util.List;
 
+/**
+ * JWT 鉴权过滤器：解析请求头中的 Token 并写入安全上下文。
+ * <p>AI 辅助生成：作者已阅读理解其逻辑，并对本类代码负责。</p>
+ */
 @Component
 @RequiredArgsConstructor
 public class JwtFilter extends OncePerRequestFilter {

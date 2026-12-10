@@ -11,6 +11,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * 登录失败计数与临时锁定（内存实现，重启后清空，适用于演示环境）。
  * 同一邮箱连续失败达到上限后锁定一段时间，锁定期间拒绝登录。
+ * <p>AI 辅助生成：作者已阅读理解其逻辑，并对本类代码负责。</p>
  */
 @Service
 public class LoginAttemptService {

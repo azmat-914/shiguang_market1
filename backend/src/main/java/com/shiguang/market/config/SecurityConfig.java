@@ -12,6 +12,10 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 
+/**
+ * Spring Security 配置：无状态会话、接口鉴权与角色控制。
+ * <p>AI 辅助生成：作者已阅读理解其逻辑，并对本类代码负责。</p>
+ */
 @Configuration
 @RequiredArgsConstructor
 public class SecurityConfig {

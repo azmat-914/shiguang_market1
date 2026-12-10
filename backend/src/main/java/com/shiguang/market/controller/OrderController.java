@@ -9,6 +9,10 @@ import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
+/**
+ * 订单接口：创建、查询、支付与取消。
+ * <p>AI 辅助生成：作者已阅读理解其逻辑，并对本类代码负责。</p>
+ */
 @RestController
 @RequestMapping("/api/orders")
 @RequiredArgsConstructor

@@ -15,6 +15,10 @@ import java.time.format.DateTimeFormatter;
 import java.util.*;
 import java.util.concurrent.ThreadLocalRandom;
 
+/**
+ * 订单业务：下单扣库存、支付、取消回滚库存、订单快照与状态流转。
+ * <p>AI 辅助生成：作者已阅读理解其逻辑，并对本类代码负责。</p>
+ */
 @Service
 @RequiredArgsConstructor
 public class OrderService {
